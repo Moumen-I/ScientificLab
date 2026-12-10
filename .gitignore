@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+__MACOSX/
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# macOS distribution
+dmg_staging/
+*.dmg
+*.app/
