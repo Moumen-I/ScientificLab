@@ -12,6 +12,8 @@ ScientificLab is an educational desktop application for scientific simulation an
 
 **Python 3.13 · macOS ARM64 tested · MIT · FR / EN**
 
+![ScientificLab — Dashboard](screenshots/dashboard.webp)
+
 ## Features
 
 | Module | Simulations and analysis |
@@ -24,6 +26,23 @@ ScientificLab is an educational desktop application for scientific simulation an
 | Finance | Simple and compound interest, monthly contributions, return and inflation |
 
 Dark interface, French and English navigation, interactive plots and PNG/PDF export. A console mode is also available; its features may differ from the graphical interface.
+
+## Screenshots
+
+Actual screenshots of the macOS build on an M3 iMac, using the English interface.
+
+| Mathematics — function, derivative and tangent | Nuclear physics — decay and activity |
+|---|---|
+| ![Mathematics — function, derivative and tangent](screenshots/mathematics.webp) | ![Nuclear physics — decay and activity](screenshots/nuclear-physics.webp) |
+
+| Waves — mechanical propagation | Mechanics — uniform linear motion |
+|---|---|
+| ![Waves — mechanical propagation](screenshots/waves.webp) | ![Mechanics — uniform linear motion](screenshots/mechanics.webp) |
+
+| Chemistry — pH scale | Finance — simple interest |
+|---|---|
+| ![Chemistry — pH scale](screenshots/chemistry.webp) | ![Finance — simple interest](screenshots/finance.webp) |
+
 
 ## Installation
 

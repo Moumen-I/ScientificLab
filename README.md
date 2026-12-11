@@ -12,6 +12,8 @@ ScientificLab est une application de bureau pédagogique de simulation et d’an
 
 **Python 3.13 · macOS ARM64 testé · MIT · FR / EN**
 
+![ScientificLab — Tableau de bord](screenshots/dashboard.webp)
+
 ## Fonctionnalités
 
 | Module | Simulations et analyses |
@@ -24,6 +26,23 @@ ScientificLab est une application de bureau pédagogique de simulation et d’an
 | Finance | Intérêts simples et composés, versements mensuels, rentabilité et inflation |
 
 Interface sombre, navigation en français et anglais, graphiques interactifs et exportation PNG/PDF. Un mode console est également disponible ; ses fonctionnalités peuvent différer de celles de l’interface graphique.
+
+## Captures d’écran
+
+Captures réelles de la version macOS sur iMac M3, interface anglaise.
+
+| Mathématiques — fonction, dérivée et tangente | Physique nucléaire — décroissance et activité |
+|---|---|
+| ![Mathématiques — fonction, dérivée et tangente](screenshots/mathematics.webp) | ![Physique nucléaire — décroissance et activité](screenshots/nuclear-physics.webp) |
+
+| Ondes — propagation mécanique | Mécanique — mouvement rectiligne uniforme |
+|---|---|
+| ![Ondes — propagation mécanique](screenshots/waves.webp) | ![Mécanique — mouvement rectiligne uniforme](screenshots/mechanics.webp) |
+
+| Chimie — échelle de pH | Finance — intérêts simples |
+|---|---|
+| ![Chimie — échelle de pH](screenshots/chemistry.webp) | ![Finance — intérêts simples](screenshots/finance.webp) |
+
 
 ## Installation
 
