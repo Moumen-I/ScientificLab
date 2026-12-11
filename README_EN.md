@@ -1,3 +1,5 @@
+[![ScientificLab Tests](https://github.com/Moumen-I/ScientificLab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Moumen-I/ScientificLab/actions/workflows/tests.yml)
+
 # ScientificLab 1.0.0
 
 **Explore. Calculate. Simulate.**
