@@ -1,5 +1,7 @@
 [![ScientificLab Tests](https://github.com/Moumen-I/ScientificLab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Moumen-I/ScientificLab/actions/workflows/tests.yml)
 
+**[Download ScientificLab for macOS - v1.0.0](https://github.com/Moumen-I/ScientificLab/releases/download/v1.0.0/ScientificLab-1.0.0-arm64.dmg)**
+
 # ScientificLab 1.0.0
 
 **Explore. Calculate. Simulate.**
