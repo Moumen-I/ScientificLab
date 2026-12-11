@@ -54,7 +54,7 @@ Captures réelles de la version macOS sur iMac M3, interface anglaise.
 
 Une version ARM64 a été construite avec PyInstaller 6.22.3 sur un iMac M3 sous macOS Tahoe 26.5. Le fichier `ScientificLab-1.0.0-arm64.dmg` (environ 42 Mio) intègre Python et ses dépendances. Son intégrité a été vérifiée et l’application installée dans Applications a été lancée avec succès sur cet iMac. Aucun Python externe n’est nécessaire pour cette version.
 
-La mise à disposition du DMG est prévue dans les [Releases](https://github.com/Moumen-I/ScientificLab/releases). L’application n’est pas notariée ni signée avec un certificat Developer ID ; Gatekeeper peut donc refuser son ouverture sur d’autres Mac. La compatibilité avec les autres versions de macOS n’est pas établie, et cette compilation ne cible pas les Mac Intel. Ne désactivez pas les protections de macOS.
+Le DMG est disponible dans les [Releases](https://github.com/Moumen-I/ScientificLab/releases). L’application n’est pas notariée ni signée avec un certificat Developer ID ; Gatekeeper peut donc refuser son ouverture sur d’autres Mac. La compatibilité avec les autres versions de macOS n’est pas établie, et cette compilation ne cible pas les Mac Intel. Ne désactivez pas les protections de macOS.
 
 ### Installation depuis les sources
 
@@ -117,10 +117,10 @@ python -m unittest -v test_scientificlab
 
 La suite `unittest` vérifie huit méthodes de test, incluant des sous-tests pour les expressions, les modèles physiques, la langue et l’ouverture des six interfaces dans les deux langues (avec contrôle de résultats par défaut en chimie et finance). Sans écran, le test graphique est explicitement ignoré. Ces tests ne constituent pas une validation exhaustive des animations, de la mémoire ou de la compatibilité multiplateforme.
 
-**Validation locale sur iMac M3 :** 8 méthodes de test réussies en 3,765 s, sans test ignoré, le 10 décembre 2026 (heure locale affichée). Dix vérifications manuelles de l’application compilée ont également été confirmées par l’auteur. Aucun résultat GitHub Actions n’est encore disponible.
+**Validation locale sur iMac M3 :** 8 méthodes de test réussies en 3,765 s, sans test ignoré, le 10 décembre 2026 (heure locale affichée). Dix vérifications manuelles de l’application compilée ont également été confirmées par l’auteur. Les 8 méthodes de test ont également réussi sur GitHub Actions sous Ubuntu 24.04 avec Python 3.13, sans test ignoré.
 
 ## Statut et licence
 
-Version 1.0.0, projet éducatif sous [licence MIT](LICENSE.txt). La licence concerne le code du projet ; les dépendances conservent leurs licences respectives. Distribution publique et compatibilité sur d’autres machines à vérifier.
+Version 1.0.0, projet éducatif sous [licence MIT](LICENSE.txt). La licence concerne le code du projet ; les dépendances conservent leurs licences respectives. Distribution publique vérifiée, avec contrôle SHA-256 et ouverture sur iMac M3. Compatibilité sur d’autres machines à vérifier.
 
 **Auteur :** Imad Moumen — projet développé avec assistance IA.

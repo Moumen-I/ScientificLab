@@ -54,7 +54,7 @@ Actual screenshots of the macOS build on an M3 iMac, using the English interface
 
 An ARM64 build was created with PyInstaller 6.22.3 on an M3 iMac running macOS Tahoe 26.5. The `ScientificLab-1.0.0-arm64.dmg` disk image (approximately 42 MiB) bundles Python and its dependencies. Its integrity was verified, and the installed application was launched successfully from Applications on that iMac. No separate Python installation is needed for this build.
 
-The DMG is planned for distribution through [Releases](https://github.com/Moumen-I/ScientificLab/releases). The application is neither notarized nor signed with an Apple Developer ID certificate; Gatekeeper may prevent it from opening on other Macs. Compatibility with other macOS versions remains unverified, and this build does not target Intel Macs. Do not disable macOS security protections.
+The DMG is available through [Releases](https://github.com/Moumen-I/ScientificLab/releases). The application is neither notarized nor signed with an Apple Developer ID certificate; Gatekeeper may prevent it from opening on other Macs. Compatibility with other macOS versions remains unverified, and this build does not target Intel Macs. Do not disable macOS security protections.
 
 ### Install from source
 
@@ -117,10 +117,10 @@ python -m unittest -v test_scientificlab
 
 The `unittest` suite contains eight test methods, including subtests for expressions, physical models, language handling and opening all six graphical modules in both languages (with default result checks in chemistry and finance). Without a display, the graphical test is explicitly skipped. The suite does not exhaustively validate animations, memory usage or cross-platform compatibility.
 
-**Local validation on M3 iMac:** all 8 test methods passed in 3.765 s, with no skips, on 10 December 2026 (displayed local time). The author also confirmed ten manual checks of the packaged application. No GitHub Actions results are available yet.
+**Local validation on M3 iMac:** all 8 test methods passed in 3.765 s, with no skips, on 10 December 2026 (displayed local time). The author also confirmed ten manual checks of the packaged application. All 8 test methods also passed on GitHub Actions using Ubuntu 24.04 and Python 3.13, with no skipped tests.
 
 ## Status and licence
 
-Version 1.0.0, educational project under the [MIT licence](LICENSE.txt). Project code is covered by this licence; dependencies retain their respective licences. Public distribution and compatibility on other machines remain to be verified.
+Version 1.0.0, educational project under the [MIT licence](LICENSE.txt). Project code is covered by this licence; dependencies retain their respective licences. Public download, SHA-256 integrity and launch on the M3 iMac have been verified. Compatibility on other machines remains unverified.
 
 **Author:** Imad Moumen — developed with AI assistance.
